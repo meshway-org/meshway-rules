@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 408,
+    "counts": {
+      "exact": 4,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 5
+    },
+    "digest": "sha256:68a549b7ae4db91268e63d6a0524a306996c0f5fe1b1e8c20c736e150f5d4946",
+    "entries": 9,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 4,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 5
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 297,
+      "format": "classical",
+      "sha256": "d84dba639c0b5c9c8501f68c5b0998db9774e3c2e700a6d5cc4c294655edceaa"
+    }
+  },
+  "upstream": {
+    "commit": "392a6fcbabfda5d4d4e3948e723aa29f312ba926",
+    "path": "geo/geosite/classical/category-entertainment@ads.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
