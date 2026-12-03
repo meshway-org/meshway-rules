@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 5888,
+    "counts": {
+      "exact": 11,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 681
+    },
+    "digest": "sha256:11f14dc6d38e2992365c1bc999c44ebfcb5e5434d02bbf1455736abd6e88e467",
+    "entries": 692,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 734",
+          "entry": "DOMAIN-REGEX,^.+-mihayo\\.akamaized\\.net$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 22,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 712
+        },
+        "redundant": 42,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 19635,
+      "format": "classical",
+      "sha256": "67746db1437a70545b2a6d7c1b16ff6ab565f46074d3eca8ca8bc7a69664975d"
+    }
+  },
+  "upstream": {
+    "commit": "5cd0bff8713cd111d97cda586078da09d150924f",
+    "path": "geo/geosite/classical/category-entertainment-cn.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 576,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 39
+    },
+    "digest": "sha256:0430c2a624c069feccc18959f11d01f5c5277ab09a006a5c5e45a2563f1318bb",
+    "entries": 39,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 39
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 1366,
+      "format": "classical",
+      "sha256": "21612a93047e66934a7f541024e0acc36e70e83d46475aa014e6cb4af0042834"
+    }
+  },
+  "upstream": {
+    "commit": "5cd0bff8713cd111d97cda586078da09d150924f",
+    "path": "geo/geosite/classical/alibaba@!cn.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1096,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 111
+    },
+    "digest": "sha256:a1cc552088266e74455042da343788cc586e7d197752337a6d6e71fbf10097dd",
+    "entries": 111,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 117
+        },
+        "redundant": 6,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 3008,
+      "format": "classical",
+      "sha256": "5db41e4f78c663de559faa1a1e473c2868fdbe8060050a21bd3e6169107a8731"
+    }
+  },
+  "upstream": {
+    "commit": "5cd0bff8713cd111d97cda586078da09d150924f",
+    "path": "geo/geosite/classical/qihoo360.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
