@@ -1,0 +1,4 @@
+{
+  "keyId": "ed25519:68dfc59cf585e0320129db7f1716b0dbb3d13c462fcefee7151d4b51ae1fc45c",
+  "signature": "073e7cd7424e15a5a7a51f37da4e196588f7c03bcf1c37fb6cdf7995c31b2fe87211bbfb7c108d667cd42de7b773ce9aa2bfcf2abcbd4c54f0cb44301d411e0d"
+}
