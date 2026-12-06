@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 2448,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 235
+    },
+    "digest": "sha256:e4814239238a59fa21fd585a10f90cc8f9c38fada18616fef2fbbdc68a7119a6",
+    "entries": 235,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 48,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 253
+        },
+        "redundant": 66,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 7894,
+      "format": "classical",
+      "sha256": "29cecb1da7c93d20b45dd082b9e28a9d4775574d7603f0cc9b6e3c27b62a50df"
+    }
+  },
+  "upstream": {
+    "commit": "c553b50afc57bf5f5acac6d4ac5005bd01d8f506",
+    "path": "geo/geosite/classical/mailru-group.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
