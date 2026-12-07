@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 3168,
+    "counts": {
+      "exact": 0,
+      "ipv4": 54,
+      "ipv6": 79,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 0
+    },
+    "digest": "sha256:a6d03a3368b9379dcbbd1f3a7210ae99e80d9fca0095ce36d5bcfd8991429160",
+    "entries": 133,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 176,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 0
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 4630,
+      "format": "classical",
+      "sha256": "d53ea76e5e8dc11bca075e5c4f13b51011ac2e3878c011c98934c66f99e3325b"
+    }
+  },
+  "upstream": {
+    "commit": "a4ac10c69c02e092ed212130f26689296a1df718",
+    "path": "geo/geoip/classical/cu.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
