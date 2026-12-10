@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 344,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 13
+    },
+    "digest": "sha256:d0877f591269f2891966934e5e8c62b8df571d80c43f6addf89971e91c596746",
+    "entries": 13,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 13
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 351,
+      "format": "classical",
+      "sha256": "ae7176283480afc40db79440d22af21f22f83c9203e07ed3abcd80c93b096e8a"
+    }
+  },
+  "upstream": {
+    "commit": "3acd6e891eec507cd083bcc0753b16fb78f130c7",
+    "path": "geo/geosite/classical/midea.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

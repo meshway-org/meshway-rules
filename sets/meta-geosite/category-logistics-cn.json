@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1560,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 159
+    },
+    "digest": "sha256:ac9bea62c1eb81b2085fcaea25219606163b399277580d641ab1248a6186a3bc",
+    "entries": 159,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 160
+        },
+        "redundant": 1,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 4299,
+      "format": "classical",
+      "sha256": "d24f7d1cc4a91ced24b443793177f98916e23996a9931458787977b85a2d4d23"
+    }
+  },
+  "upstream": {
+    "commit": "3acd6e891eec507cd083bcc0753b16fb78f130c7",
+    "path": "geo/geosite/classical/category-logistics-cn.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 616,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 46
+    },
+    "digest": "sha256:2f86ee3946047b2352ee937e6ac706fa080a484d3031b047a30b0df597740467",
+    "entries": 46,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 47
+        },
+        "redundant": 1,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 1371,
+      "format": "classical",
+      "sha256": "55c5e0ed26a3a033afd9cad08b4a082a2e544c507e7039b52616bfcee7e0c4ed"
+    }
+  },
+  "upstream": {
+    "commit": "3acd6e891eec507cd083bcc0753b16fb78f130c7",
+    "path": "geo/geosite/classical/cctv.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
