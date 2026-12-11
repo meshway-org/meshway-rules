@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 8456,
+    "counts": {
+      "exact": 0,
+      "ipv4": 755,
+      "ipv6": 69,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 0
+    },
+    "digest": "sha256:d0de318b5d23b004b73da74e586e5b41cbb6c264dc2a6c121b7d79af86ee6107",
+    "entries": 824,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 899,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 0
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 21157,
+      "format": "classical",
+      "sha256": "5182f8b45aeb5f4db55afb1872c52f51420c86951b637e10ba66e2d4f1e56e48"
+    }
+  },
+  "upstream": {
+    "commit": "8600f4938937951c63ab77764e067cc0254ba858",
+    "path": "geo/geoip/classical/cloudflare.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

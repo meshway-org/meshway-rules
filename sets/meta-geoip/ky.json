@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 3928,
+    "counts": {
+      "exact": 0,
+      "ipv4": 137,
+      "ipv6": 82,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 0
+    },
+    "digest": "sha256:002d9e9c60aef1acb06778ed0d69e49fd67de65555a629aec0846d6c21dd379f",
+    "entries": 219,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 274,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 0
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 7131,
+      "format": "classical",
+      "sha256": "00fd1242c8ee683fe3fca279644db0535e00615dffbd0113ec0f68612aa5e63d"
+    }
+  },
+  "upstream": {
+    "commit": "8600f4938937951c63ab77764e067cc0254ba858",
+    "path": "geo/geoip/classical/ky.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
