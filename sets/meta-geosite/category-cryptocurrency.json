@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 2816,
+    "counts": {
+      "exact": 8,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 239
+    },
+    "digest": "sha256:0f2f5b12d71ab8053b4531c04e816ba6f7f08c6aa7724a69c21a406423b32960",
+    "entries": 247,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 8,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 239
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 6777,
+      "format": "classical",
+      "sha256": "e60d7ce2afd525344f1863fda19039010b88752d847278edb00f26c81cb3a9a5"
+    }
+  },
+  "upstream": {
+    "commit": "113ba83fab9e7ac20a4ea7608764270ec7baa662",
+    "path": "geo/geosite/classical/category-cryptocurrency.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

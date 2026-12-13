@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 2144,
+    "counts": {
+      "exact": 1,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 210
+    },
+    "digest": "sha256:735ac4abaa6f44515db99adbc5a86a3aea70c99cbc02da1c30c6ed5b5c0117e7",
+    "entries": 211,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 3,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 211
+        },
+        "redundant": 3,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 5620,
+      "format": "classical",
+      "sha256": "686891e5ba0951f25294667c1dbefb3d9267241a008e96d37731583e0443c83c"
+    }
+  },
+  "upstream": {
+    "commit": "113ba83fab9e7ac20a4ea7608764270ec7baa662",
+    "path": "geo/geosite/classical/category-education-cn.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

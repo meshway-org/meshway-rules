@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 6000,
+    "counts": {
+      "exact": 2,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 657
+    },
+    "digest": "sha256:e632aabdb7aff5e5937e714814b94d5e5c58028aca35a6eb3e281ebf70220279",
+    "entries": 659,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 5,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 659
+        },
+        "redundant": 5,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 18290,
+      "format": "classical",
+      "sha256": "9de87379c4e36989ea5bc8cee881b596edab35711a14135a27f33306656da145"
+    }
+  },
+  "upstream": {
+    "commit": "113ba83fab9e7ac20a4ea7608764270ec7baa662",
+    "path": "geo/geosite/classical/category-finance.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

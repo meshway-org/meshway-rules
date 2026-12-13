@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 3024,
+    "counts": {
+      "exact": 45,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 192
+    },
+    "digest": "sha256:b8a01b2010798c0643374c1ccd6ecd8e98526b0fa723d1e605e5ac4db28a224c",
+    "entries": 237,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 221",
+          "entry": "DOMAIN-REGEX,^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 45,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 192
+        },
+        "redundant": 0,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 7363,
+      "format": "classical",
+      "sha256": "ea611648e5258b22df5e122495e2f5d3371c01ad5e5cc0add534ad6faaecb9d9"
+    }
+  },
+  "upstream": {
+    "commit": "113ba83fab9e7ac20a4ea7608764270ec7baa662",
+    "path": "geo/geosite/classical/category-ai-!cn.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
