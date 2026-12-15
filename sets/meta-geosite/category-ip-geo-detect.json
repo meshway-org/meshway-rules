@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 12360,
+    "counts": {
+      "exact": 121,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 1583
+    },
+    "digest": "sha256:3e3f5e1c270510c47d34fdc24c26ada17a390e66dd18ce9996bdec109fab668b",
+    "entries": 1704,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 121,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 1583
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 44515,
+      "format": "classical",
+      "sha256": "49774e151678e3029e3313d6b1887ecd573bb039bc0d92c4c9dbac548e588c5f"
+    }
+  },
+  "upstream": {
+    "commit": "dbcd3b2df1bb1f71757472d013a1a701c40de16d",
+    "path": "geo/geosite/classical/category-ip-geo-detect.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

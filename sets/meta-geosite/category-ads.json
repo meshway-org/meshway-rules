@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 9128,
+    "counts": {
+      "exact": 161,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 695
+    },
+    "digest": "sha256:622207a989fde195441663c0d6c105faf39aa9de4c4b33db38d1ff7ed25f9059",
+    "entries": 856,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 450",
+          "entry": "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 161,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 695
+        },
+        "redundant": 0,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 26313,
+      "format": "classical",
+      "sha256": "c95a4cde8629b8c8cb39d073545b3e769dbd30c740418ccd399984b75ef2da40"
+    }
+  },
+  "upstream": {
+    "commit": "dbcd3b2df1bb1f71757472d013a1a701c40de16d",
+    "path": "geo/geosite/classical/category-ads.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
