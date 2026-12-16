@@ -1,0 +1,74 @@
+{
+  "conversion": {
+    "bytes": 60120,
+    "counts": {
+      "exact": 53,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 3,
+      "subdomain": 0,
+      "suffix": 7504
+    },
+    "digest": "sha256:30e30b13b3c9b609cce75ed680a7cd8746e1c57600e828d90d9b5791f3744d7c",
+    "entries": 7560,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 7479",
+          "entry": "DOMAIN-REGEX,^ewcdn[0-9]+\\.nowe\\.com$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 7480",
+          "entry": "DOMAIN-REGEX,.+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 8078",
+          "entry": "DOMAIN-REGEX,^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 8079",
+          "entry": "DOMAIN-REGEX,^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 8379",
+          "entry": "DOMAIN-REGEX,.+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 8380",
+          "entry": "DOMAIN-REGEX,.+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 987,
+          "keyword": 3,
+          "subdomain": 0,
+          "suffix": 7593
+        },
+        "redundant": 1023,
+        "unconverted": {
+          "regex": 6
+        }
+      }
+    },
+    "source": {
+      "bytes": 253463,
+      "format": "classical",
+      "sha256": "c821e4fa7b2b4e056019b9cbf1cc9c7e52f41554cf5c20291a8dda140828d9fb"
+    }
+  },
+  "upstream": {
+    "commit": "ab6b1e7b298350bc45f9cbcb318b98ea392749fe",
+    "path": "geo/geosite/classical/category-companies.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 656,
+    "counts": {
+      "exact": 12,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 17
+    },
+    "digest": "sha256:1567f777f79a0cf4d31ee4feb3f4b70ed2790f3c9c4c33bf5b53c82d8583c2ad",
+    "entries": 29,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 24",
+          "entry": "DOMAIN-REGEX,^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 12,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 17
+        },
+        "redundant": 0,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 1031,
+      "format": "classical",
+      "sha256": "56c35e7c8aee133bcfe50aacbec379addc47d59a3309693fcffeb498e3a45825"
+    }
+  },
+  "upstream": {
+    "commit": "ab6b1e7b298350bc45f9cbcb318b98ea392749fe",
+    "path": "geo/geosite/classical/openai.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "conversion": {
+    "bytes": 5848,
+    "counts": {
+      "exact": 19,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 842
+    },
+    "digest": "sha256:d2768b88b8f4680be2ca3a82e2c64e5b68988a2d665f319760a7e6c3c7260210",
+    "entries": 861,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 1077",
+          "entry": "DOMAIN-REGEX,^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 1078",
+          "entry": "DOMAIN-REGEX,^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 245,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 853
+        },
+        "redundant": 237,
+        "unconverted": {
+          "regex": 2
+        }
+      }
+    },
+    "source": {
+      "bytes": 30980,
+      "format": "classical",
+      "sha256": "d966bbd7af91f956b2b39f717a47e8f5c18f5d2a300b3a0a833bcae120e30bcb"
+    }
+  },
+  "upstream": {
+    "commit": "ab6b1e7b298350bc45f9cbcb318b98ea392749fe",
+    "path": "geo/geosite/classical/alphabet.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
