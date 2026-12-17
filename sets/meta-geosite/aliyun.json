@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 880,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 82
+    },
+    "digest": "sha256:bd5e70450f38ed361a955cd5d44181c5c2135137acb994d8b37477e606cb56d2",
+    "entries": 82,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 90
+        },
+        "redundant": 8,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 3105,
+      "format": "classical",
+      "sha256": "41302fc5ea08aa319173a419239935e9416af1d46426bb588aa482ab8303b826"
+    }
+  },
+  "upstream": {
+    "commit": "76807ccacb0c5fa7fbaabd3653bd1b1071c7dc08",
+    "path": "geo/geosite/classical/aliyun.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

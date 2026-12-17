@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1512,
+    "counts": {
+      "exact": 0,
+      "ipv4": 55,
+      "ipv6": 27,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 0
+    },
+    "digest": "sha256:74639f520803f98d2da6bf9bd6e7d1343dd995d4caadd5d5df43271d1f90f56f",
+    "entries": 82,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 125,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 0
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 3165,
+      "format": "classical",
+      "sha256": "46cc3179c0da230497452a6d3763f8ea6e82dca5bfa8e90d40b7b2483c50ac5e"
+    }
+  },
+  "upstream": {
+    "commit": "76807ccacb0c5fa7fbaabd3653bd1b1071c7dc08",
+    "path": "geo/geoip/classical/facebook.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
