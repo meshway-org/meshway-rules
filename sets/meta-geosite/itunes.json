@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 744,
+    "counts": {
+      "exact": 3,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 53
+    },
+    "digest": "sha256:284993fa3643898578610421f8de85604322c31cd4fede9f842909553f057211",
+    "entries": 56,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 49,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 53
+        },
+        "redundant": 46,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 3461,
+      "format": "classical",
+      "sha256": "cf5e59c77c0b504dec2ebd2bbec52649256ada1464b8498b67f71999da2d5504"
+    }
+  },
+  "upstream": {
+    "commit": "1774f54180c7c9a84f8002a3de1fafa7c120b2c6",
+    "path": "geo/geosite/classical/itunes.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
