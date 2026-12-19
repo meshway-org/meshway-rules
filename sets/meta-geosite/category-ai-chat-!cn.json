@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 3064,
+    "counts": {
+      "exact": 45,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 196
+    },
+    "digest": "sha256:198c2a9674328cd12f231a628b77f52a01a32c05640595dacbb5e1d3b075f264",
+    "entries": 241,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 225",
+          "entry": "DOMAIN-REGEX,^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 45,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 196
+        },
+        "redundant": 0,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 7471,
+      "format": "classical",
+      "sha256": "139b7f6409a1016ccdbbad38e2736b1a102ce6770332d291a32ee68eb3e8226b"
+    }
+  },
+  "upstream": {
+    "commit": "65cb85b26572d5d803a17fb86fae9a17c3fa2c92",
+    "path": "geo/geosite/classical/category-ai-chat-!cn.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
