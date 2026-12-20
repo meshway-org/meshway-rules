@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 12968,
+    "counts": {
+      "exact": 11,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 1415
+    },
+    "digest": "sha256:c21d7dc2c64121383d5a51da4f7f2d0e046ddc4d2a838ffc4e7e935b32ebc1b8",
+    "entries": 1426,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 255,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 1420
+        },
+        "redundant": 249,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 53563,
+      "format": "classical",
+      "sha256": "b1d83e9c4e55263ecc200fd9bf589b224cb490c74279bff508cc9f8985d7c4b0"
+    }
+  },
+  "upstream": {
+    "commit": "13d3b149e3000c7cc9c63101414ffaf77469b8f9",
+    "path": "geo/geosite/classical/apple.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 10752,
+    "counts": {
+      "exact": 4,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 1292
+    },
+    "digest": "sha256:083cc59a7a7a1d05f82b432708002f51ba6333165a8befb600c13a19eedc5b09",
+    "entries": 1296,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 39,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 1293
+        },
+        "redundant": 36,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 37200,
+      "format": "classical",
+      "sha256": "b388bcc52ef4807398b2d2297175c7ff9aca9d089008ca5484a292045934c796"
+    }
+  },
+  "upstream": {
+    "commit": "13d3b149e3000c7cc9c63101414ffaf77469b8f9",
+    "path": "geo/geosite/classical/category-ecommerce.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1512,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 112
+    },
+    "digest": "sha256:0ccd74fd1a256a4d05d9e881f41383562fade8125121f11aa391b17db21328df",
+    "entries": 112,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 2,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 112
+        },
+        "redundant": 2,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 3208,
+      "format": "classical",
+      "sha256": "38c64fd3ce64dc9af888e2c59c189139c5b2d9d5d63fb4be8abb1f01f900f7ff"
+    }
+  },
+  "upstream": {
+    "commit": "13d3b149e3000c7cc9c63101414ffaf77469b8f9",
+    "path": "geo/geosite/classical/tbank-ru.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
