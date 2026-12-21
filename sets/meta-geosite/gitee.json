@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 256,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 4
+    },
+    "digest": "sha256:fe4902d44839647fe779cc5d6023ed3647429abf513ec8cc59a4819f411f5955",
+    "entries": 4,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 4
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 105,
+      "format": "classical",
+      "sha256": "b58f7f8bd5c2750f09807512277bd7485584112562b6f5e8851e6b1c033502fb"
+    }
+  },
+  "upstream": {
+    "commit": "35c897fd08a7e79cdc5b75a8a7a8057baa52284f",
+    "path": "geo/geosite/classical/gitee.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

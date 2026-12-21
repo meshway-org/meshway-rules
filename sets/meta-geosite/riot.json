@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1048,
+    "counts": {
+      "exact": 2,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 74
+    },
+    "digest": "sha256:7e87c2932fc4cb796797b52f516079acf8fd7539fec59bdc2e53cb424e7f158f",
+    "entries": 76,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 2,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 74
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 2283,
+      "format": "classical",
+      "sha256": "82b0b77388c9410228d1f1681f4a26511975daba3e1ecb2832568de5a3522abc"
+    }
+  },
+  "upstream": {
+    "commit": "35c897fd08a7e79cdc5b75a8a7a8057baa52284f",
+    "path": "geo/geosite/classical/riot.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
