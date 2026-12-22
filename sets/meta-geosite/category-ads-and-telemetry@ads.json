@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 7944,
+    "counts": {
+      "exact": 160,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 585
+    },
+    "digest": "sha256:c9aefa15c7a576af91ead0f8d24b9c819ad830dd6d3d652a84db8892d0b19b58",
+    "entries": 745,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 356",
+          "entry": "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 222,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 768
+        },
+        "redundant": 245,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 31329,
+      "format": "classical",
+      "sha256": "1b5b762426070e81639f8edb7b8e1051a8f539f1f287209e527da320898a63ee"
+    }
+  },
+  "upstream": {
+    "commit": "72a5474a02fc0877e3471fb9fe37c6c9ddc012cd",
+    "path": "geo/geosite/classical/category-ads-and-telemetry@ads.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

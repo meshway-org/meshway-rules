@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 3448,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 357
+    },
+    "digest": "sha256:2f22ffb77e4a139e50867c3c9d2630dfce3e14a6ad1132a2b8658b39e7774561",
+    "entries": 357,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 3,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 359
+        },
+        "redundant": 5,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 9718,
+      "format": "classical",
+      "sha256": "20558fdb517e76ca3d650619dc4492c44a74cd2430d4fbe11ddbc814522e3f4b"
+    }
+  },
+  "upstream": {
+    "commit": "72a5474a02fc0877e3471fb9fe37c6c9ddc012cd",
+    "path": "geo/geosite/classical/category-bank-ru.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
