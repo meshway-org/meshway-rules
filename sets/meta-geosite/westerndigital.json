@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 360,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 23
+    },
+    "digest": "sha256:08f8442e627fe7eee1bbfa7558da0c12ceab79410a49ae2311064abf6df638cb",
+    "entries": 23,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 23
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 607,
+      "format": "classical",
+      "sha256": "ff4e50ea41387b2cdda220355ab218a71418c809df4c050290b1edddb8899e6b"
+    }
+  },
+  "upstream": {
+    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+    "path": "geo/geosite/classical/westerndigital.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

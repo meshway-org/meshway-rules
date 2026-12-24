@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 608,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 36
+    },
+    "digest": "sha256:cba899ff7cbf4e45479129e29f0e28efbc5b28b4cfd91c51ef40d4a0aa73f436",
+    "entries": 36,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 36
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 1133,
+      "format": "classical",
+      "sha256": "1d49f90c23c711031415daa8b49272c1625c91e9f28d2e0c8a099371370e9623"
+    }
+  },
+  "upstream": {
+    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+    "path": "geo/geosite/classical/test-ipv6.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

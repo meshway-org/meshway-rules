@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 256,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 2
+    },
+    "digest": "sha256:a733e9aef27294988e61a976b95a04871fbfc555095871da00bc52272f5c9249",
+    "entries": 2,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 2
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 69,
+      "format": "classical",
+      "sha256": "7ce51669945493e7529b81109bb2d1c5c69c8d8326b074c474233350c03a8204"
+    }
+  },
+  "upstream": {
+    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+    "path": "geo/geosite/classical/projectsekai.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

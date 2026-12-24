@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 304,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 10
+    },
+    "digest": "sha256:25eec2d7c25f50d17d3113e8a67b23bd976e65dd7057ce96574d047c75b00647",
+    "entries": 10,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 10
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 259,
+      "format": "classical",
+      "sha256": "db08fe4a845afd3aa42b534bf619a7a4dbb1137192be41952d01e00780fe3b25"
+    }
+  },
+  "upstream": {
+    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+    "path": "geo/geosite/classical/okx.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

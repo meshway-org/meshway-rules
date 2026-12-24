@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1032,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 91
+    },
+    "digest": "sha256:838bf22d9a90645d3ad171022862b04ea3e60766058384dfe8a9a103e20a5208",
+    "entries": 91,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 117
+        },
+        "redundant": 26,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 3146,
+      "format": "classical",
+      "sha256": "6ad70b1fb279f98189a030696bd95618ecf2414b9dec5aa626794a3f87d7a4de"
+    }
+  },
+  "upstream": {
+    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+    "path": "geo/geosite/classical/category-social-media-cn.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

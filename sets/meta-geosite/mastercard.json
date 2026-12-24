@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1824,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 184
+    },
+    "digest": "sha256:870d77c993179650532d8b35e8af068d242d4c6403d27aa36504ebcc2202a6a8",
+    "entries": 184,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 184
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 5827,
+      "format": "classical",
+      "sha256": "dd1a184249bd3558deca3bc95c79fe1dc0868fea8addd6d38e410216177c82a3"
+    }
+  },
+  "upstream": {
+    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+    "path": "geo/geosite/classical/mastercard.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1584,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 124
+    },
+    "digest": "sha256:333c434a8c61d4fe0bc038b0efb74abbfc595df924903bb9d3a6c2a44b77a6ef",
+    "entries": 124,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 124
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 3889,
+      "format": "classical",
+      "sha256": "55bdd82c26cb10733e7561f47cd15c823a1d1b3eab00e105c50d575e6a11c773"
+    }
+  },
+  "upstream": {
+    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+    "path": "geo/geosite/classical/nintendo.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

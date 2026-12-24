@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 776,
+    "counts": {
+      "exact": 1,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 48
+    },
+    "digest": "sha256:08d88218b053d3241b12fe461bde9a5e10d7f7aff482e0d29300a695906f43a8",
+    "entries": 49,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 1,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 48
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 1454,
+      "format": "classical",
+      "sha256": "4286b7247cb2640b09032ae7c6a1003ffc61e668308cf60bd801715a3d6ac0a0"
+    }
+  },
+  "upstream": {
+    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+    "path": "geo/geosite/classical/qualcomm.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

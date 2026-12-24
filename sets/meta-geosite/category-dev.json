@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 7448,
+    "counts": {
+      "exact": 75,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 630
+    },
+    "digest": "sha256:4d2e2634df76b5070116ecd37611282970de161d63be0d57e4dd38964fccff10",
+    "entries": 705,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 734",
+          "entry": "DOMAIN-REGEX,.+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 92,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 641
+        },
+        "redundant": 28,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 21951,
+      "format": "classical",
+      "sha256": "8db9c45289ff596f825ac80ad1543286729852812f2567b077cc4b1ebc854182"
+    }
+  },
+  "upstream": {
+    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+    "path": "geo/geosite/classical/category-dev.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

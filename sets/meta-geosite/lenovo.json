@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 752,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 61
+    },
+    "digest": "sha256:dec88f65b2f0b89b87d4169fa25602092ddcf09c94cfd9485cca7ef2e9ade3e3",
+    "entries": 61,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 61
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 1710,
+      "format": "classical",
+      "sha256": "e897373ac8d8b4a9f58beb06901d41722658249a68d6f7e416c0fd4f0679f5df"
+    }
+  },
+  "upstream": {
+    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+    "path": "geo/geosite/classical/lenovo.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

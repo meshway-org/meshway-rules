@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 424,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 18
+    },
+    "digest": "sha256:479d6b6b7385bc6db77dd43edaf9198b4851c92013e83d5e5e32a626513050b8",
+    "entries": 18,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 19",
+          "entry": "DOMAIN-REGEX,(\\w+)-static-[0-9]+\\.cdntogo\\.net$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 18
+        },
+        "redundant": 0,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 523,
+      "format": "classical",
+      "sha256": "ad90b9e283b1b6b71664377cd8a574fc7c57fa0949ea67fe580d9ed2ca31b4cd"
+    }
+  },
+  "upstream": {
+    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+    "path": "geo/geosite/classical/kinopub.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

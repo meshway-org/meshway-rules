@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1344,
+    "counts": {
+      "exact": 1,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 103
+    },
+    "digest": "sha256:28876ab7ae4d10c531ff6561b19a2962e02106d0bedb10c63fdb443fc8f16e95",
+    "entries": 104,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 1,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 103
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 3089,
+      "format": "classical",
+      "sha256": "e77672b2a124174ae08138b3b49d2950efd1bc6ba065ac19bee5af73618b3eda"
+    }
+  },
+  "upstream": {
+    "commit": "9fbf7792af8ff2260d760bb37107c1a473852df4",
+    "path": "geo/geosite/classical/vmware.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
