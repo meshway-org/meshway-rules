@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 264,
+    "counts": {
+      "exact": 5,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 1
+    },
+    "digest": "sha256:e91c6753ac3d11713e13269454617e21cd56ed92cb024bdcb05c7b5b88cb601d",
+    "entries": 6,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 5,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 1
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 156,
+      "format": "classical",
+      "sha256": "ba26e6147741d1b3930aec540ffe81a37194f7c698fdbdd6b8536773b06c874f"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/microsoft-pki.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

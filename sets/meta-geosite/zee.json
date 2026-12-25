@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 488,
+    "counts": {
+      "exact": 1,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 21
+    },
+    "digest": "sha256:e8e61ffd4a829062b0c9bbea304a2527e0bee28100968a9cac597f401018abed",
+    "entries": 22,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 1,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 21
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 605,
+      "format": "classical",
+      "sha256": "5ce55aa5fd2fb240d5c1f6a2dc3766db64181e7fa351f2fb75f9249780c2e7b5"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/zee.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

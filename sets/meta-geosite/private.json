@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 984,
+    "counts": {
+      "exact": 14,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 118
+    },
+    "digest": "sha256:1af9a0cba890399db6dc931efc1bcb7e529462410730283cf81f0e7bc1d61798",
+    "entries": 132,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 133",
+          "entry": "DOMAIN-REGEX,^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 14,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 118
+        },
+        "redundant": 0,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 4302,
+      "format": "classical",
+      "sha256": "b291465de180746955548da683fbf0fcd34308b6fc9d57b1df9fe51ddcdbce37"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/private.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

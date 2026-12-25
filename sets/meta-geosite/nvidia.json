@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 648,
+    "counts": {
+      "exact": 2,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 63
+    },
+    "digest": "sha256:be98a2bb4cb38d062e85a995f24405d6e97f5b4ca6282a25bb5d0a2d790f31b8",
+    "entries": 65,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 3,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 63
+        },
+        "redundant": 1,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 1758,
+      "format": "classical",
+      "sha256": "3c52fb2a86ec96053010fc05beb2db282129c41c85c0681ee6661f744baf9897"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/nvidia.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

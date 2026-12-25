@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1088,
+    "counts": {
+      "exact": 1,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 92
+    },
+    "digest": "sha256:69a14cdbce60d5fcbfb60fd1c9fba91be35f5a0bbebad0751587b9f9e9f3e36d",
+    "entries": 93,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 6,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 94
+        },
+        "redundant": 7,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 2678,
+      "format": "classical",
+      "sha256": "39c90df8a69e12e704ffc395c40e0775c5d91b6b48ed7f64068c06c25d5ec847"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/sber.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

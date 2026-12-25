@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 2416,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 287
+    },
+    "digest": "sha256:d5cbb21a4acd7cc396e7a22e1cbed94d9b3502ebec8abe58a2838a41a65b2a8e",
+    "entries": 287,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 287
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 7725,
+      "format": "classical",
+      "sha256": "575073fa01b49d44cf7e1cfa5aac9458817566d795d823ccad03b66864bad764"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/intel.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

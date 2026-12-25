@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 3608,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 409
+    },
+    "digest": "sha256:a2a464c2f52e4f9d7de7f56b040572e03d6a89b8a5cb4063343d7ecb22e68533",
+    "entries": 409,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 409
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 10682,
+      "format": "classical",
+      "sha256": "5844ed68840555fb8410c472587d60dee229be37e4545e4fc768ce61bd4a2307"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/category-gov-ru.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

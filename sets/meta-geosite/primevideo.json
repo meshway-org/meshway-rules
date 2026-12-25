@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 560,
+    "counts": {
+      "exact": 10,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 14
+    },
+    "digest": "sha256:8c417ceaab996d55b2a854ce56a7dc90e90e009e8a2e3409fcc8486f69561a06",
+    "entries": 24,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 10,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 14
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 798,
+      "format": "classical",
+      "sha256": "b9311ecb8c0c2aa4c20198bec51d4d260f97f4a322a16d2a1c2306e7b2205407"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/primevideo.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

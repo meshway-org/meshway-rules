@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1320,
+    "counts": {
+      "exact": 2,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 111
+    },
+    "digest": "sha256:1037385707e6b214e5c920b98b0dbed71c976ebe9f7695469d73079d476e497c",
+    "entries": 113,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 2,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 113
+        },
+        "redundant": 2,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 3004,
+      "format": "classical",
+      "sha256": "83d8f2cb1f8b49fa16d1f9aab13fd58139e4e9f0f3fc2e24e6eb936095a7ec70"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/category-forums.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

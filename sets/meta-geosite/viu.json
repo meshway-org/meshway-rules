@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 312,
+    "counts": {
+      "exact": 4,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 2
+    },
+    "digest": "sha256:6e9c20882dab18a0fe2deac7ca4d2d12c6fb0566951f97c6048990b84caf8bcd",
+    "entries": 6,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 7",
+          "entry": "DOMAIN-REGEX,^ewcdn[0-9]+\\.nowe\\.com$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 4,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 2
+        },
+        "redundant": 0,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 213,
+      "format": "classical",
+      "sha256": "d990401f75ca1b041a7bbdae5cf65637ae0d2f4e13918e98f2beb91e46b29d4d"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/viu.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

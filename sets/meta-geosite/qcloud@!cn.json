@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 528,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 63
+    },
+    "digest": "sha256:d156dd4c50030f686dd4623b93d8d64106e8582a42662cb858c401a4e1287318",
+    "entries": 63,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 63
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 2464,
+      "format": "classical",
+      "sha256": "702a4f7668172a285eccfef64fbef1bc069dc19313de91d074f16940b5ffc85a"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/qcloud@!cn.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 6280,
+    "counts": {
+      "exact": 1,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 587
+    },
+    "digest": "sha256:5a848da03a881a7833a698f258172d8bf372e1d7273f6c2df01e3c43a8df5dc8",
+    "entries": 588,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 1,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 587
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 21275,
+      "format": "classical",
+      "sha256": "15ee2d6cb6cbdad711eaaec551d8e24c5fd161b54e03f945980dbaf1d2530f45"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/beats.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

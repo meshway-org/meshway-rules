@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 984,
+    "counts": {
+      "exact": 1,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 177
+    },
+    "digest": "sha256:9a6619352032aa5462da97420e223f7d40cabb3b895d0a8a70d7fcbb82103677",
+    "entries": 178,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 1,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 178
+        },
+        "redundant": 1,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 4910,
+      "format": "classical",
+      "sha256": "09fefb00bd15f9b87a4a053eb29fbfe34b19a84280dd0d8c324b21ee2bcae218"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/youtube.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

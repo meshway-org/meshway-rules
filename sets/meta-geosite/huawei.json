@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 2712,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 302
+    },
+    "digest": "sha256:c04a506cb497140a51c365d198570fca67e81abb85858c39aa63158db8596b73",
+    "entries": 302,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 345
+        },
+        "redundant": 43,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 10495,
+      "format": "classical",
+      "sha256": "db96516da6e94e08d27cb305090fe9842397880a3008c56ae0340414c26c9410"
+    }
+  },
+  "upstream": {
+    "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+    "path": "geo/geosite/classical/huawei.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
