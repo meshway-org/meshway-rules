@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 504,
+    "counts": {
+      "exact": 3,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 26
+    },
+    "digest": "sha256:9986e90f5d6a519ddf9f0fa45f3095d6cf53f31da0e2e87a1104fd2bfb75f4c1",
+    "entries": 29,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 30",
+          "entry": "DOMAIN-REGEX,^ewcdn[0-9]+\\.nowe\\.com$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 3,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 26
+        },
+        "redundant": 0,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 808,
+      "format": "classical",
+      "sha256": "2209e1d7b21af621b32d8094395e41ae5e37c121a6f3063f7c71d5fe13294f1a"
+    }
+  },
+  "upstream": {
+    "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
+    "path": "geo/geosite/classical/pccw.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

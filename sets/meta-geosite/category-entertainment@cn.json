@@ -1,0 +1,54 @@
+{
+  "conversion": {
+    "bytes": 1464,
+    "counts": {
+      "exact": 63,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 40
+    },
+    "digest": "sha256:28f3d5bafa204e2eba82ff9936ef290201eb9037c5a1461e7115c3e6f66483a0",
+    "entries": 103,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 104",
+          "entry": "DOMAIN-REGEX,^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 105",
+          "entry": "DOMAIN-REGEX,^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 63,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 40
+        },
+        "redundant": 0,
+        "unconverted": {
+          "regex": 2
+        }
+      }
+    },
+    "source": {
+      "bytes": 3541,
+      "format": "classical",
+      "sha256": "d70cc82a2735b1dd363660e2e7aaa59c31631d8a4c20457da701b3ad225b8c60"
+    }
+  },
+  "upstream": {
+    "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
+    "path": "geo/geosite/classical/category-entertainment@cn.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

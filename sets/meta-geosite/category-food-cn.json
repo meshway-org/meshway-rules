@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 864,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 62
+    },
+    "digest": "sha256:3494dbe9a45a62434aa50d05e8e666de8a86dc211f6acb445a78c6c2c4f3a3d2",
+    "entries": 62,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 66
+        },
+        "redundant": 4,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 1798,
+      "format": "classical",
+      "sha256": "b87cb733f6d34e6a18bd1dd682f92df27dcb9032b3a7ab14e2c44b69f3b3addb"
+    }
+  },
+  "upstream": {
+    "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
+    "path": "geo/geosite/classical/category-food-cn.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

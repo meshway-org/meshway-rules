@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1224,
+    "counts": {
+      "exact": 1,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 208
+    },
+    "digest": "sha256:70219b9334bacf56e19204af5a34d5ee0cfac44367c17a89a1f005c0adc70dd4",
+    "entries": 209,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 1,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 209
+        },
+        "redundant": 1,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 5393,
+      "format": "classical",
+      "sha256": "945fa6acc1b99be430bf786ea5a2076d10447500e3f9cdc5f23de80ea3fd059c"
+    }
+  },
+  "upstream": {
+    "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
+    "path": "geo/geosite/classical/dell.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

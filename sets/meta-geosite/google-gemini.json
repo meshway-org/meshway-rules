@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 848,
+    "counts": {
+      "exact": 31,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 30
+    },
+    "digest": "sha256:2784c28d75aa257ca684711e9b6c6d2c201f8731208300d5d5f26130c14045fd",
+    "entries": 61,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 31,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 30
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 2156,
+      "format": "classical",
+      "sha256": "8e8bcd438868b1e0c89af47d50354476bd4aeea775521a1b1799c719b28d9582"
+    }
+  },
+  "upstream": {
+    "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
+    "path": "geo/geosite/classical/google-gemini.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

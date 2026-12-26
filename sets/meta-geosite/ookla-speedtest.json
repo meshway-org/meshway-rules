@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 440,
+    "counts": {
+      "exact": 1,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 19
+    },
+    "digest": "sha256:418250cc783ba2c58c938ef7fbaca8a61cf2051805d7f39f7fc3b7d331eae205",
+    "entries": 20,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 21",
+          "entry": "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 1,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 19
+        },
+        "redundant": 0,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 670,
+      "format": "classical",
+      "sha256": "1f2ffe217faf2b510825e52fef83b5c59f56512726836403aefd7b8e0252a64b"
+    }
+  },
+  "upstream": {
+    "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
+    "path": "geo/geosite/classical/ookla-speedtest.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

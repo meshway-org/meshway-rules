@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1136,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 98
+    },
+    "digest": "sha256:7cfb50f638faca7d41e044dd3c1b3c2ba2cd6aaf19fb55f5203813018b2c3194",
+    "entries": 98,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 98
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 3314,
+      "format": "classical",
+      "sha256": "0d9584ad8f3d9ac5e73b9917108d46dbb947b2b5af8a625b1dee6b3884ec1727"
+    }
+  },
+  "upstream": {
+    "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
+    "path": "geo/geosite/classical/bridgestone.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 2936,
+    "counts": {
+      "exact": 2,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 309
+    },
+    "digest": "sha256:c401f80916d399a4b77a58dd99ed4d86afe475739ce4628bb6ea1cbfec37265d",
+    "entries": 311,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 313",
+          "entry": "DOMAIN-REGEX,^.+-mihayo\\.akamaized\\.net$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 2,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 310
+        },
+        "redundant": 1,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 8395,
+      "format": "classical",
+      "sha256": "7e7dc89edf91802890b8a0c4afe9153c6926eddd87c077e7738c3aa20df9e794"
+    }
+  },
+  "upstream": {
+    "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
+    "path": "geo/geosite/classical/category-games-cn.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

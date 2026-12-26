@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 952,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 84
+    },
+    "digest": "sha256:fd38a1b85029555734bd73ea4694083d77d0c1ef262189779602cc734e1c1ac6",
+    "entries": 84,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 84
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 2549,
+      "format": "classical",
+      "sha256": "797265a708f2e7c40dcfa8b42156cd328c35ab6153741b2049e3a8be8996e555"
+    }
+  },
+  "upstream": {
+    "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
+    "path": "geo/geosite/classical/category-bank-jp.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

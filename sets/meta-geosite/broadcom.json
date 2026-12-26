@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 1360,
+    "counts": {
+      "exact": 1,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 104
+    },
+    "digest": "sha256:4c46296606c1656a9ef63bb87230f4b8b581f806eeb874d12229b43cdc1eae0f",
+    "entries": 105,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 1,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 104
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 3116,
+      "format": "classical",
+      "sha256": "e48becd12142d7a28bd050080fec32912f6a5e1522a347ed373ff1d6989bae17"
+    }
+  },
+  "upstream": {
+    "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
+    "path": "geo/geosite/classical/broadcom.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

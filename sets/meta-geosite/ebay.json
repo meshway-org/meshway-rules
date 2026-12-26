@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 3472,
+    "counts": {
+      "exact": 1,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 362
+    },
+    "digest": "sha256:21d4e44f4ab6feb8c8c5f95609753389c4ec3344d606d330db1655214fd2e27d",
+    "entries": 363,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 1,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 362
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 10416,
+      "format": "classical",
+      "sha256": "bbbf7443401d3f05636c357e7d35b989f9a72e106d6b4208b569667ed84c58d6"
+    }
+  },
+  "upstream": {
+    "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
+    "path": "geo/geosite/classical/ebay.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

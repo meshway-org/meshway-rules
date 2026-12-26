@@ -1,0 +1,59 @@
+{
+  "conversion": {
+    "bytes": 778768,
+    "counts": {
+      "exact": 6,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 108130
+    },
+    "digest": "sha256:a001dd632dc1db9831e68004c670156335f547463835f65962668cebd9f3c68c",
+    "entries": 108136,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 108672",
+          "entry": "DOMAIN-REGEX,.+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 108673",
+          "entry": "DOMAIN-REGEX,.+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 108674",
+          "entry": "DOMAIN-REGEX,^.+-mihayo\\.akamaized\\.net$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 43,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 108628
+        },
+        "redundant": 535,
+        "unconverted": {
+          "regex": 3
+        }
+      }
+    },
+    "source": {
+      "bytes": 2890599,
+      "format": "classical",
+      "sha256": "8a8cae983529a97e7d25421b2406edd4686d6581a0f78d4942ea7cc0c50612b9"
+    }
+  },
+  "upstream": {
+    "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
+    "path": "geo/geosite/classical/cn.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
