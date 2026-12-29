@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 6560,
+    "counts": {
+      "exact": 17,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 624
+    },
+    "digest": "sha256:9baeeeb28baa4890b2bf5de07bdeca3811ee020ca061d9d5f12fadf21b9e939b",
+    "entries": 641,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 714",
+          "entry": "DOMAIN-REGEX,^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 73,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 640
+        },
+        "redundant": 72,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 22423,
+      "format": "classical",
+      "sha256": "b3892e7a9fcdd4f5bf41793914272aa49f6d2c2056d49e4a9f112b9082bebd3d"
+    }
+  },
+  "upstream": {
+    "commit": "c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4",
+    "path": "geo/geosite/classical/microsoft.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
