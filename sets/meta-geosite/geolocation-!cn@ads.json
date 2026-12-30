@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 3560,
+    "counts": {
+      "exact": 135,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 166
+    },
+    "digest": "sha256:040c3f24a1fe27b67aef2b9925ba84512d5e9161483cb22f486118be3770ed17",
+    "entries": 301,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 135,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 166
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 8800,
+      "format": "classical",
+      "sha256": "459bbbdd4c55395e67cb5a239e96a784c46f2480177194ddd44245f099811f11"
+    }
+  },
+  "upstream": {
+    "commit": "27b4681be210b4c2fcda963c48c5e8e1dfdead32",
+    "path": "geo/geosite/classical/geolocation-!cn@ads.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 848,
+    "counts": {
+      "exact": 1,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 65
+    },
+    "digest": "sha256:84232c8982baadc19a98fe0aa13a8b0332af5bf2814a5cb7e09696a65769a560",
+    "entries": 66,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 1,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 65
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 1774,
+      "format": "classical",
+      "sha256": "e9ce6a4c21fc46ac544c0789dc62f1a223edbb1de61232cedec3092cc8f34d13"
+    }
+  },
+  "upstream": {
+    "commit": "27b4681be210b4c2fcda963c48c5e8e1dfdead32",
+    "path": "geo/geosite/classical/hbo.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

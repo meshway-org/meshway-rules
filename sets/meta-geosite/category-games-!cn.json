@@ -1,0 +1,59 @@
+{
+  "conversion": {
+    "bytes": 9696,
+    "counts": {
+      "exact": 95,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 807
+    },
+    "digest": "sha256:96ae501cd0c2146e16ef8401c8f3c0c1ef565fc21376ed5bc3f537fc7a4c3de6",
+    "entries": 902,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 906",
+          "entry": "DOMAIN-REGEX,^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 907",
+          "entry": "DOMAIN-REGEX,^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 908",
+          "entry": "DOMAIN-REGEX,^epicgames-download\\d\\.akamaized\\.net$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 96,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 809
+        },
+        "redundant": 3,
+        "unconverted": {
+          "regex": 3
+        }
+      }
+    },
+    "source": {
+      "bytes": 27633,
+      "format": "classical",
+      "sha256": "cf644a036e6b4bb6ceb10a3238a06728921a9e1f9aabde0cc5f01dc9e7dd4e2d"
+    }
+  },
+  "upstream": {
+    "commit": "27b4681be210b4c2fcda963c48c5e8e1dfdead32",
+    "path": "geo/geosite/classical/category-games-!cn.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
