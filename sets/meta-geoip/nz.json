@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 49208,
+    "counts": {
+      "exact": 0,
+      "ipv4": 1933,
+      "ipv6": 1048,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 0
+    },
+    "digest": "sha256:cc07d6b04e4851b35b5e6fca4cdf3a77c21e25674665316032772a6517300b58",
+    "entries": 2981,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 3987,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 0
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 102919,
+      "format": "classical",
+      "sha256": "b3ba5f02fafc8e731e0fd230d59c50f60853e70c6fd15eef1e14048a869afded"
+    }
+  },
+  "upstream": {
+    "commit": "59a27ca9d64050847ac56c25456c8594c549e882",
+    "path": "geo/geoip/classical/nz.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

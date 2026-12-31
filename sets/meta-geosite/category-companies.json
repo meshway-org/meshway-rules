@@ -1,0 +1,79 @@
+{
+  "conversion": {
+    "bytes": 60552,
+    "counts": {
+      "exact": 53,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 7543
+    },
+    "digest": "sha256:074c794037805d3857f2d36b65c731bdc969f6a8dda51499eb36fb380ce9ccca",
+    "entries": 7596,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 8269",
+          "entry": "DOMAIN-REGEX,.+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 8270",
+          "entry": "DOMAIN-REGEX,.+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 8271",
+          "entry": "DOMAIN-REGEX,.+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 8272",
+          "entry": "DOMAIN-REGEX,^ewcdn[0-9]+\\.nowe\\.com$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 8273",
+          "entry": "DOMAIN-REGEX,^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 8274",
+          "entry": "DOMAIN-REGEX,^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 8275",
+          "entry": "DOMAIN-REGEX,^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 641,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 7627
+        },
+        "redundant": 672,
+        "unconverted": {
+          "regex": 7
+        }
+      }
+    },
+    "source": {
+      "bytes": 242586,
+      "format": "classical",
+      "sha256": "96954704b4f05f20d4d2a50d81ab633f16d270603db80f9226276168a3b53643"
+    }
+  },
+  "upstream": {
+    "commit": "59a27ca9d64050847ac56c25456c8594c549e882",
+    "path": "geo/geosite/classical/category-companies.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

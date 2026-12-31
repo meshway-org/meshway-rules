@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 2592,
+    "counts": {
+      "exact": 85,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 140
+    },
+    "digest": "sha256:5d5db339cddde748b043618747f84a0758b2ad51d8dbce7e428f7307500c6469",
+    "entries": 225,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 85,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 140
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 6507,
+      "format": "classical",
+      "sha256": "91b6633e4c99065508e800b62ee551f3c8b1052004e6acebbaf0d454f6c878d4"
+    }
+  },
+  "upstream": {
+    "commit": "59a27ca9d64050847ac56c25456c8594c549e882",
+    "path": "geo/geosite/classical/category-companies@ads.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

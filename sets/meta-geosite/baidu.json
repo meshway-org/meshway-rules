@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 832,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 86
+    },
+    "digest": "sha256:49507d85eba5fea08a09864f6c9d63f1821f9d57b4e78c1bf7f89a021bd8beed",
+    "entries": 86,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 136
+        },
+        "redundant": 50,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 3827,
+      "format": "classical",
+      "sha256": "8402385cef152d31c98117bbc42cac9b1eff05ed77a4c04e960a9c678ada3994"
+    }
+  },
+  "upstream": {
+    "commit": "59a27ca9d64050847ac56c25456c8594c549e882",
+    "path": "geo/geosite/classical/baidu.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
