@@ -1,0 +1,49 @@
+{
+  "conversion": {
+    "bytes": 816,
+    "counts": {
+      "exact": 9,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 31
+    },
+    "digest": "sha256:54cee643bd846bd4c56bb64d45f18898ae246328fb57fae8ae3dbb0bc82e22fb",
+    "entries": 40,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 45",
+          "entry": "DOMAIN-REGEX,^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 11,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 33
+        },
+        "redundant": 4,
+        "unconverted": {
+          "regex": 1
+        }
+      }
+    },
+    "source": {
+      "bytes": 1591,
+      "format": "classical",
+      "sha256": "9cb8404991175aba5dee61658b05e1b526d6b45c53931a7a14d7d12f6e00e13f"
+    }
+  },
+  "upstream": {
+    "commit": "f7d4039bdf0e2f62242dbf6822330e3c05f77df5",
+    "path": "geo/geosite/classical/github.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

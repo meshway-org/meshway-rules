@@ -1,0 +1,45 @@
+{
+  "conversion": {
+    "bytes": 264,
+    "counts": {
+      "exact": 2,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 1
+    },
+    "digest": "sha256:c11105b0a6fbf08a6247dfa17616225ef225d98d40cc2c3dbdb083843af0590a",
+    "entries": 3,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 2,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 1
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 128,
+      "format": "classical",
+      "sha256": "82e5184eb73cf3513a3ba4da863dd31632a73a848ce3d14842a1a66cc2344c8a"
+    }
+  },
+  "held": {
+    "reason": "entries dropped from 3 to 1",
+    "since": "2026-12-30T10:50:57Z"
+  },
+  "upstream": {
+    "commit": "c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4",
+    "path": "geo/geosite/classical/azure@telemetry.list",
+    "ref": "c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

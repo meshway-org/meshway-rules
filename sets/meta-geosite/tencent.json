@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 4800,
+    "counts": {
+      "exact": 0,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 566
+    },
+    "digest": "sha256:b2ac6801db965934b237734ad290aa5ab755a9d157d5af619ecd7b5a091e613a",
+    "entries": 566,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 1,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 696
+        },
+        "redundant": 131,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 20018,
+      "format": "classical",
+      "sha256": "b2728df82e989f6e3180eee82d6ad68d8f92e9de99010ff57e8b851b054f752c"
+    }
+  },
+  "upstream": {
+    "commit": "f7d4039bdf0e2f62242dbf6822330e3c05f77df5",
+    "path": "geo/geosite/classical/tencent.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

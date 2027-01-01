@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 3272,
+    "counts": {
+      "exact": 60,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 198
+    },
+    "digest": "sha256:3904368db104df85d4b2e18ed85f33c9e8f22cd5715fc06616171904eec70df1",
+    "entries": 258,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 66,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 198
+        },
+        "redundant": 6,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 8684,
+      "format": "classical",
+      "sha256": "a9a7b67c0d2dc63df88cd755f1b02d0211e93a268efcf39a8c2e02f12733b6ee"
+    }
+  },
+  "upstream": {
+    "commit": "f7d4039bdf0e2f62242dbf6822330e3c05f77df5",
+    "path": "geo/geosite/classical/category-telemetry.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
