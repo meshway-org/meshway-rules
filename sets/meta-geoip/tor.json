@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 5304,
+    "counts": {
+      "exact": 0,
+      "ipv4": 637,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 0
+    },
+    "digest": "sha256:c1f5f29cca47c6382d2f59bf899b64df1605d6661e9254ee3bab2e92c2958fcd",
+    "entries": 637,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 739,
+          "exact": 0,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 0
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 18646,
+      "format": "classical",
+      "sha256": "6ca3f05bc5f7a7179506b3669d39782752fe542e950c587eee58804a879b52da"
+    }
+  },
+  "upstream": {
+    "commit": "5eb241fc01bb0fcccf8e0d317b7287b534b62309",
+    "path": "geo/geoip/classical/tor.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "conversion": {
+    "bytes": 7408,
+    "counts": {
+      "exact": 55,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 634
+    },
+    "digest": "sha256:14b1c45955410c5efd24de3fc717146178c0b8003eaaf7ad1dfaa41f7f7c8979",
+    "entries": 689,
+    "format": 1,
+    "report": {
+      "items": [
+        {
+          "at": "line 720",
+          "entry": "DOMAIN-REGEX,.+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$",
+          "reason": "regex"
+        },
+        {
+          "at": "line 721",
+          "entry": "DOMAIN-REGEX,^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
+          "reason": "regex"
+        }
+      ],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 74,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 645
+        },
+        "redundant": 30,
+        "unconverted": {
+          "regex": 2
+        }
+      }
+    },
+    "source": {
+      "bytes": 21165,
+      "format": "classical",
+      "sha256": "de70fc73e66b8d41cace7bc2e349823d4341ce26aac81758558f71b0bbc78a25"
+    }
+  },
+  "upstream": {
+    "commit": "5eb241fc01bb0fcccf8e0d317b7287b534b62309",
+    "path": "geo/geosite/classical/category-dev.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}

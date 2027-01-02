@@ -1,0 +1,41 @@
+{
+  "conversion": {
+    "bytes": 864,
+    "counts": {
+      "exact": 32,
+      "ipv4": 0,
+      "ipv6": 0,
+      "keyword": 0,
+      "subdomain": 0,
+      "suffix": 32
+    },
+    "digest": "sha256:82ebbac7874b7984b915cf255691e9f6a1459c29f8597259f9edfad35566b965",
+    "entries": 64,
+    "format": 1,
+    "report": {
+      "items": [],
+      "summary": {
+        "converted": {
+          "cidr": 0,
+          "exact": 32,
+          "keyword": 0,
+          "subdomain": 0,
+          "suffix": 32
+        },
+        "redundant": 0,
+        "unconverted": {}
+      }
+    },
+    "source": {
+      "bytes": 2241,
+      "format": "classical",
+      "sha256": "85d7ecd8fe94349bcbf2ba2800f474aa658b1a10dc34eaed9021eafce9809986"
+    }
+  },
+  "upstream": {
+    "commit": "5eb241fc01bb0fcccf8e0d317b7287b534b62309",
+    "path": "geo/geosite/classical/google-deepmind.list",
+    "ref": "meta",
+    "repo": "MetaCubeX/meta-rules-dat"
+  }
+}
